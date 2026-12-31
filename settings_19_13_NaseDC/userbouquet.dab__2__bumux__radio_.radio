@@ -1,0 +1,29 @@
+#NAME DAB+ 2. Bumux (Radio)
+#SERVICE 5002:0:2:1688:25AE:DB1:0:0:0:0:http%3a//regiocast.streamabc.net/regc-80s80smweb2517500-mp3-192-1672667?sABC=6o2s2496%25230%2523815p2o5642oq6o530n6pqop2582r6rnq%2523&aw_0_1st.playerid=&amsparams=playerid%3a;skey%3a1798251670:80s80s
+#DESCRIPTION 80s80s
+#SERVICE 5002:0:2:CCBF:1B98:DB1:0:0:0:0:https%3a//streams.90s90s.de/90s00s/mp3-192/streams.90s90s.de/:90s90s
+#DESCRIPTION 90s90s
+#SERVICE 5002:0:2:7784:9908:DB1:0:0:0:0:https%3a//absolut-germany.live-sm.absolutradio.de/absolut-germany/stream/mp3:Absolut Germany
+#DESCRIPTION Absolut Germany
+#SERVICE 5002:0:2:2BDA:261:DB1:0:0:0:0:https%3a//absolut-top.live-sm.absolutradio.de/absolut-hot/stream/aacp?maxvbr=3:Absolut HOT
+#DESCRIPTION Absolut HOT
+#SERVICE 5002:0:2:FA3D:6437:DB1:0:0:0:0:http%3a//absolut-top.live-sm.absolutradio.de/absolut-top:Absolut TOP
+#DESCRIPTION Absolut TOP
+#SERVICE 5002:0:2:25A8:E593:DB1:0:0:0:0:https%3a//edge05.live-sm.absolutradio.de/absolut-bella/stream/mp3:Absolut Bella
+#DESCRIPTION Absolut Bella
+#SERVICE 5002:0:2:1F28:8EE3:DB1:0:0:0:0:https%3a//radio.toggo.de/live/mp3-192:TOGGO Radio
+#DESCRIPTION TOGGO Radio
+#SERVICE 5002:0:2:1A1D:84D6:DB1:0:0:0:0:https%3a//s1-webradio.oldie-antenne.de/oldie-antenne?aw_0_1st.playerid=OldieAntenneWebPlayer:Oldie Antenne
+#DESCRIPTION Oldie Antenne
+#SERVICE 5002:0:2:DEE9:6B1:DB1:0:0:0:0:https%3a//stream.rockantenne.de/rockantenne/stream/mp3:Rock Antenne
+#DESCRIPTION Rock Antenne
+#SERVICE 5002:0:2:A2BF:4BDB:DB1:0:0:0:0:https%3a//cdn05.radio.cloud%3a8128/AIDA-OMNIA-GAI:AIDAradio
+#DESCRIPTION AIDAradio
+#SERVICE 5002:0:2:D0F8:1EA4:DB1:0:0:0:0:https%3a//web.streams.brillux.radio/brillux-radio?aggregator=web:Brillux Radio
+#DESCRIPTION Brillux Radio
+#SERVICE 5002:0:2:3593:DF8A:DB1:0:0:0:0:https%3a//frontend.streamonkey.net/nostalgie-live/stream/mp3:Nostalgie
+#DESCRIPTION Nostalgie
+#SERVICE 5002:0:2:FF43:351E:DB1:0:0:0:0:http%3a//stream.rtlradio.de/rtl-de-beste-hits/mp3-192/vtuner:RTL Deutschlands Hit-Radio
+#DESCRIPTION RTL Deutschlands Hit-Radio
+#SERVICE 5002:0:2:80C1:EFB9:DB1:0:0:0:0:http%3a//live.streams.klassikradio.de/beats-radio/stream/mp3:Beats Radio
+#DESCRIPTION Beats Radio
